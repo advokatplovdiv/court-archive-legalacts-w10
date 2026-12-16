@@ -10,12 +10,7 @@
   "adms_sofia_oblast",
   "adms_sofia_grad"
  ],
- "gapq": [
-  [
-   4,
-   2019
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "cycle_reqs": 1149,
  "disc": 0,
@@ -85,6 +80,11 @@
   },
   "os_targovishte": {
    "2020": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2019": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
