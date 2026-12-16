@@ -5,18 +5,18 @@
  "n": 1,
  "misses": 0,
  "done_tasks": [],
- "gapq": [
-  [
-   0,
-   2021
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "cycle_reqs": 448,
  "disc": 0,
  "gapstats": {
   "adms_smolyan": {
    "2022": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2021": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
