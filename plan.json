@@ -2,5 +2,9 @@
  {"court": "adms_smolyan", "label": "АдмС Смолян", "code": "AD723", "phase": 1, "kinds": ["07", "06"], "case_years": [2022, 2021], "last_act_year": 2022, "size_2021": 625},
  {"court": "adms_blagoevgrad", "label": "АдмС Благоевград", "code": "AD703", "phase": 1, "kinds": ["07", "06"], "case_years": [2022, 2021], "last_act_year": 2022, "size_2021": 2276},
  {"court": "adms_sofia_oblast", "label": "АдмС София-област", "code": "AD702", "phase": 1, "kinds": ["07", "06"], "case_years": [2021], "last_act_year": 2021, "size_2021": 1715},
- {"court": "adms_sofia_grad", "label": "АдмС София-град", "code": "AD701", "phase": 1, "kinds": ["07", "06"], "case_years": [2026, 2025, 2024, 2023, 2022, 2021], "last_act_year": 2026, "size_2021": 18347}
+ {"court": "adms_sofia_grad", "label": "АдмС София-град", "code": "AD701", "phase": 1, "kinds": ["07", "06"], "case_years": [2026, 2025, 2024, 2023, 2022, 2021], "last_act_year": 2026, "size_2021": 18347},
+ {"court": "os_targovishte", "label": "ОС Търговище", "code": "DC350", "phase": 1, "kinds": ["05", "01", "09"], "case_years": [2020, 2019, 2018, 2017, 2016, 2015], "size_2021": 822, "miss": {"05": 50}},
+ {"court": "adms_pazardzhik", "label": "АдмС Пазарджик", "code": "AD715", "phase": 1, "kinds": ["07", "06"], "case_years": [2020, 2019, 2018, 2017, 2016, 2015], "size_2021": 1829},
+ {"court": "adms_veliko_tarnovo", "label": "АдмС Велико Търново", "code": "AD706", "phase": 1, "kinds": ["07", "06"], "case_years": [2020, 2019, 2018, 2017, 2016, 2015], "size_2021": 1346},
+ {"court": "adms_pernik", "label": "АдмС Перник", "code": "AD716", "phase": 1, "kinds": ["07", "06"], "case_years": [2020, 2019, 2018, 2017, 2016, 2015], "size_2021": 979}
 ]
