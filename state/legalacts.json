@@ -9,9 +9,22 @@
   "adms_blagoevgrad",
   "adms_sofia_oblast"
  ],
- "gapq": [],
+ "gapq": [
+  [
+   3,
+   2023
+  ],
+  [
+   3,
+   2022
+  ],
+  [
+   3,
+   2021
+  ]
+ ],
  "gapv": 1,
- "cycle_reqs": 0,
+ "cycle_reqs": 896,
  "disc": 0,
  "gapstats": {
   "adms_smolyan": {
@@ -129,5 +142,5 @@
    "06"
   ]
  ],
- "vi": 4
+ "vi": 12
 }
