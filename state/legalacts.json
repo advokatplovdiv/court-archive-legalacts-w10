@@ -7,9 +7,14 @@
  "done_tasks": [
   "adms_smolyan"
  ],
- "gapq": [],
+ "gapq": [
+  [
+   1,
+   2021
+  ]
+ ],
  "gapv": 1,
- "cycle_reqs": 1400,
+ "cycle_reqs": 448,
  "disc": 0,
  "gapstats": {
   "adms_smolyan": {
@@ -55,6 +60,6 @@
    "06"
   ]
  ],
- "vi": 0,
- "pause_until": 1797404902.877993
+ "vi": 4,
+ "pause_until": 0
 }
