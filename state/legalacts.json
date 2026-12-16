@@ -12,15 +12,11 @@
  "gapq": [
   [
    3,
-   2026
-  ],
-  [
-   3,
    2025
   ]
  ],
  "gapv": 1,
- "cycle_reqs": 1400,
+ "cycle_reqs": 0,
  "disc": 0,
  "gapstats": {
   "adms_smolyan": {
@@ -87,7 +83,7 @@
    }
   }
  },
- "pause_until": 1797416411.7237144,
+ "pause_until": 0,
  "vlist": [
   [
    2026,
