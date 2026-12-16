@@ -10,7 +10,7 @@
  ],
  "gapq": [],
  "gapv": 1,
- "cycle_reqs": 672,
+ "cycle_reqs": 896,
  "disc": 0,
  "gapstats": {
   "adms_smolyan": {
@@ -45,5 +45,16 @@
    }
   }
  },
- "pause_until": 0
+ "pause_until": 0,
+ "vlist": [
+  [
+   2021,
+   "07"
+  ],
+  [
+   2021,
+   "06"
+  ]
+ ],
+ "vi": 2
 }
