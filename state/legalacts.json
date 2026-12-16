@@ -9,12 +9,7 @@
   "adms_blagoevgrad",
   "adms_sofia_oblast"
  ],
- "gapq": [
-  [
-   3,
-   2021
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "cycle_reqs": 896,
  "disc": 0,
@@ -72,6 +67,11 @@
     "acts": 0
    },
    "2022": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2021": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
