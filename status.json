@@ -1,13 +1,13 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w10",
- "updated": "2026-12-16 06:24 UTC",
+ "updated": "2026-12-16 06:36 UTC",
  "tasks": [
   {
    "court": "adms_smolyan",
    "label": "АдмС Смолян",
    "phase": 1,
    "years": "2022-2021",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 0,
    "other": 0
@@ -17,8 +17,8 @@
    "label": "АдмС Благоевград",
    "phase": 1,
    "years": "2022-2021",
-   "state": "чака",
-   "at": "",
+   "state": "върви",
+   "at": "2021 вид 07 № 1",
    "decisions": 0,
    "other": 0
   },
