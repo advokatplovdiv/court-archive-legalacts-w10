@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w10",
- "updated": "2026-12-16 08:04 UTC",
+ "updated": "2026-12-16 08:17 UTC",
  "tasks": [
   {
    "court": "adms_smolyan",
@@ -27,7 +27,7 @@
    "label": "АдмС София-област",
    "phase": 1,
    "years": "2021-2021",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 0,
    "other": 0
@@ -37,8 +37,8 @@
    "label": "АдмС София-град",
    "phase": 1,
    "years": "2026-2021",
-   "state": "чака",
-   "at": "",
+   "state": "върви",
+   "at": "2025 вид 07 № 1",
    "decisions": 0,
    "other": 0
   }
