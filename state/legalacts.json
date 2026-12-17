@@ -10,14 +10,9 @@
   "adms_sofia_oblast",
   "adms_sofia_grad"
  ],
- "gapq": [
-  [
-   4,
-   2015
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
- "cycle_reqs": 790,
+ "cycle_reqs": 1070,
  "disc": 0,
  "gapstats": {
   "adms_smolyan": {
@@ -106,6 +101,11 @@
    },
    "2016": {
     "probed": 81,
+    "found_cases": 2,
+    "acts": 2
+   },
+   "2015": {
+    "probed": 94,
     "found_cases": 2,
     "acts": 2
    }
