@@ -11,12 +11,7 @@
   "adms_sofia_grad",
   "os_targovishte"
  ],
- "gapq": [
-  [
-   5,
-   2020
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "cycle_reqs": 552,
  "disc": 0,
@@ -114,6 +109,13 @@
     "probed": 94,
     "found_cases": 2,
     "acts": 2
+   }
+  },
+  "adms_pazardzhik": {
+   "2020": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
    }
   }
  },
