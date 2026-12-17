@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w10",
- "updated": "2026-12-17 03:55 UTC",
+ "updated": "2026-12-17 04:10 UTC",
  "tasks": [
   {
    "court": "adms_smolyan",
@@ -47,7 +47,7 @@
    "label": "ОС Търговище",
    "phase": 1,
    "years": "2020-2015",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 1261,
    "other": 609
@@ -57,10 +57,10 @@
    "label": "АдмС Пазарджик",
    "phase": 1,
    "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
+   "state": "върви",
+   "at": "2020 вид 07 № 185",
+   "decisions": 77,
+   "other": 34
   },
   {
    "court": "adms_veliko_tarnovo",
