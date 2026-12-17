@@ -1,19 +1,24 @@
 {
  "task": 4,
- "year_i": 5,
- "kind_i": 1,
- "n": 389,
- "misses": 106,
+ "year_i": 6,
+ "kind_i": 0,
+ "n": 1,
+ "misses": 0,
  "done_tasks": [
   "adms_smolyan",
   "adms_blagoevgrad",
   "adms_sofia_oblast",
   "adms_sofia_grad"
  ],
- "gapq": [],
+ "gapq": [
+  [
+   4,
+   2015
+  ]
+ ],
  "gapv": 1,
- "cycle_reqs": 1400,
- "disc": 1,
+ "cycle_reqs": 790,
+ "disc": 0,
  "gapstats": {
   "adms_smolyan": {
    "2022": {
@@ -106,6 +111,6 @@
    }
   }
  },
- "pause_until": 1797476361.9235754,
+ "pause_until": 0,
  "blocked_runs": 0
 }
