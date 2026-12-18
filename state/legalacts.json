@@ -12,12 +12,7 @@
   "os_targovishte",
   "adms_pazardzhik"
  ],
- "gapq": [
-  [
-   6,
-   2018
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "cycle_reqs": 527,
  "disc": 0,
@@ -156,6 +151,11 @@
     "acts": 0
    },
    "2019": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2018": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
