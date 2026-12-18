@@ -11,12 +11,7 @@
   "adms_sofia_grad",
   "os_targovishte"
  ],
- "gapq": [
-  [
-   5,
-   2015
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "cycle_reqs": 714,
  "disc": 0,
@@ -138,6 +133,11 @@
     "acts": 0
    },
    "2016": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2015": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
