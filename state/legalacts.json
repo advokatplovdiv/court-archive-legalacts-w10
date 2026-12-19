@@ -13,12 +13,7 @@
   "adms_pazardzhik",
   "adms_veliko_tarnovo"
  ],
- "gapq": [
-  [
-   7,
-   2017
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "cycle_reqs": 1178,
  "disc": 0,
@@ -194,6 +189,11 @@
     "acts": 0
    },
    "2018": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2017": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
