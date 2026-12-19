@@ -13,12 +13,7 @@
   "adms_pazardzhik",
   "adms_veliko_tarnovo"
  ],
- "gapq": [
-  [
-   7,
-   2019
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "cycle_reqs": 1116,
  "disc": 0,
@@ -184,6 +179,11 @@
   },
   "adms_pernik": {
    "2020": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2019": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
