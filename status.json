@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w10",
- "updated": "2026-12-19 00:13 UTC",
+ "updated": "2026-12-19 00:26 UTC",
  "tasks": [
   {
    "court": "adms_smolyan",
@@ -67,7 +67,7 @@
    "label": "АдмС Велико Търново",
    "phase": 1,
    "years": "2020-2015",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 2572,
    "other": 1472
@@ -77,10 +77,10 @@
    "label": "АдмС Перник",
    "phase": 1,
    "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
+   "state": "върви",
+   "at": "2020 вид 07 № 201",
+   "decisions": 62,
+   "other": 21
   }
  ]
 }
