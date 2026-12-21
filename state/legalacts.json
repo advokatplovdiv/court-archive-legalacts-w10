@@ -1,6 +1,6 @@
 {
  "task": 8,
- "year_i": 1,
+ "year_i": 2,
  "kind_i": 0,
  "n": 1,
  "misses": 0,
@@ -14,9 +14,14 @@
   "adms_veliko_tarnovo",
   "adms_pernik"
  ],
- "gapq": [],
+ "gapq": [
+  [
+   8,
+   2013
+  ]
+ ],
  "gapv": 1,
- "cycle_reqs": 522,
+ "cycle_reqs": 746,
  "disc": 0,
  "gapstats": {
   "adms_smolyan": {
