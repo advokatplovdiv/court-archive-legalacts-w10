@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w10",
- "updated": "2026-12-21 18:51 UTC",
+ "updated": "2026-12-21 19:36 UTC",
  "tasks": [
   {
    "court": "adms_smolyan",
@@ -81,6 +81,96 @@
    "at": "",
    "decisions": 2764,
    "other": 1157
+  },
+  {
+   "court": "as_sofia",
+   "label": "АС София",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "върви",
+   "at": "2014 вид 05 № 35",
+   "decisions": 4,
+   "other": 1
+  },
+  {
+   "court": "os_targovishte",
+   "label": "ОС Търговище",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 1261,
+   "other": 609
+  },
+  {
+   "court": "os_vidin",
+   "label": "ОС Видин",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "os_ruse",
+   "label": "ОС Русе",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "os_shumen",
+   "label": "ОС Шумен",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "adms_silistra",
+   "label": "АдмС Силистра",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "adms_gabrovo",
+   "label": "АдмС Габрово",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "adms_sofia_grad",
+   "label": "АдмС София-град",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "adms_targovishte",
+   "label": "АдмС Търговище",
+   "phase": 2,
+   "years": "2014-2010",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
   }
  ]
 }
