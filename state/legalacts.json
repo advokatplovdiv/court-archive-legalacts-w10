@@ -14,12 +14,7 @@
   "adms_veliko_tarnovo",
   "adms_pernik"
  ],
- "gapq": [
-  [
-   8,
-   2013
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "cycle_reqs": 746,
  "disc": 0,
@@ -217,6 +212,11 @@
   },
   "as_sofia": {
    "2014": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2013": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
