@@ -15,14 +15,9 @@
   "adms_pernik",
   "as_sofia"
  ],
- "gapq": [
-  [
-   9,
-   2013
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
- "cycle_reqs": 22,
+ "cycle_reqs": 352,
  "disc": 0,
  "gapstats": {
   "adms_smolyan": {
@@ -122,6 +117,11 @@
    "2014": {
     "probed": 87,
     "found_cases": 2,
+    "acts": 3
+   },
+   "2013": {
+    "probed": 109,
+    "found_cases": 3,
     "acts": 3
    }
   },
