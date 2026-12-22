@@ -1,7 +1,7 @@
 {
  "task": 9,
- "year_i": 3,
- "kind_i": 2,
+ "year_i": 4,
+ "kind_i": 0,
  "n": 1,
  "misses": 0,
  "done_tasks": [
@@ -15,9 +15,14 @@
   "adms_pernik",
   "as_sofia"
  ],
- "gapq": [],
+ "gapq": [
+  [
+   9,
+   2011
+  ]
+ ],
  "gapv": 1,
- "cycle_reqs": 538,
+ "cycle_reqs": 1279,
  "disc": 0,
  "gapstats": {
   "adms_smolyan": {
