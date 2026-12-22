@@ -14,12 +14,7 @@
   "adms_veliko_tarnovo",
   "adms_pernik"
  ],
- "gapq": [
-  [
-   8,
-   2010
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "cycle_reqs": 1008,
  "disc": 0,
