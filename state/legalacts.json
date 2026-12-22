@@ -1,9 +1,9 @@
 {
- "task": 8,
- "year_i": 5,
+ "task": 9,
+ "year_i": 0,
  "kind_i": 0,
- "n": 1,
- "misses": 0,
+ "n": 147,
+ "misses": 1,
  "done_tasks": [
   "adms_smolyan",
   "adms_blagoevgrad",
@@ -12,12 +12,13 @@
   "os_targovishte",
   "adms_pazardzhik",
   "adms_veliko_tarnovo",
-  "adms_pernik"
+  "adms_pernik",
+  "as_sofia"
  ],
  "gapq": [],
  "gapv": 1,
- "cycle_reqs": 1008,
- "disc": 0,
+ "cycle_reqs": 1400,
+ "disc": 1,
  "gapstats": {
   "adms_smolyan": {
    "2022": {
@@ -238,41 +239,6 @@
    }
   }
  },
- "pause_until": 0,
- "blocked_runs": 0,
- "vlist": [
-  [
-   2013,
-   "05"
-  ],
-  [
-   2013,
-   "09"
-  ],
-  [
-   2012,
-   "05"
-  ],
-  [
-   2012,
-   "09"
-  ],
-  [
-   2011,
-   "05"
-  ],
-  [
-   2011,
-   "09"
-  ],
-  [
-   2010,
-   "05"
-  ],
-  [
-   2010,
-   "09"
-  ]
- ],
- "vi": 8
+ "pause_until": 1797903043.46518,
+ "blocked_runs": 0
 }
