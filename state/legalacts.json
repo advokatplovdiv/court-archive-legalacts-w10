@@ -16,12 +16,7 @@
   "as_sofia",
   "os_targovishte"
  ],
- "gapq": [
-  [
-   10,
-   2010
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "cycle_reqs": 180,
  "disc": 0,
