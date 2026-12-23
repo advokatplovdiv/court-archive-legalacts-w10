@@ -1,8 +1,8 @@
 {
  "task": 11,
- "year_i": 0,
- "kind_i": 2,
- "n": 232,
+ "year_i": 1,
+ "kind_i": 0,
+ "n": 1,
  "misses": 0,
  "done_tasks": [
   "adms_smolyan",
@@ -17,10 +17,15 @@
   "os_targovishte",
   "os_vidin"
  ],
- "gapq": [],
+ "gapq": [
+  [
+   11,
+   2014
+  ]
+ ],
  "gapv": 1,
- "cycle_reqs": 1400,
- "disc": 1,
+ "cycle_reqs": 602,
+ "disc": 0,
  "gapstats": {
   "adms_smolyan": {
    "2022": {
@@ -293,6 +298,6 @@
    }
   }
  },
- "pause_until": 1798058313.2201834,
+ "pause_until": 0,
  "blocked_runs": 0
 }
