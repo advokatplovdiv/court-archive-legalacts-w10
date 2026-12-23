@@ -16,14 +16,9 @@
   "as_sofia",
   "os_targovishte"
  ],
- "gapq": [
-  [
-   10,
-   2012
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
- "cycle_reqs": 232,
+ "cycle_reqs": 664,
  "disc": 0,
  "gapstats": {
   "adms_smolyan": {
@@ -279,6 +274,11 @@
     "probed": 683,
     "found_cases": 7,
     "acts": 7
+   },
+   "2012": {
+    "probed": 144,
+    "found_cases": 1,
+    "acts": 1
    }
   }
  },
