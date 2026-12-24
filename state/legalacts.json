@@ -19,7 +19,7 @@
  ],
  "gapq": [],
  "gapv": 1,
- "cycle_reqs": 1400,
+ "cycle_reqs": 0,
  "disc": 1,
  "gapstats": {
   "adms_smolyan": {
@@ -300,6 +300,6 @@
    }
   }
  },
- "pause_until": 1798073166.3884144,
- "blocked_runs": 0
+ "pause_until": 0,
+ "blocked_runs": 1
 }
