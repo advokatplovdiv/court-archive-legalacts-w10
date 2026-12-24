@@ -2,8 +2,8 @@
  "task": 11,
  "year_i": 1,
  "kind_i": 1,
- "n": 677,
- "misses": 8,
+ "n": 1097,
+ "misses": 12,
  "done_tasks": [
   "adms_smolyan",
   "adms_blagoevgrad",
@@ -19,7 +19,7 @@
  ],
  "gapq": [],
  "gapv": 1,
- "cycle_reqs": 437,
+ "cycle_reqs": 997,
  "disc": 1,
  "gapstats": {
   "adms_smolyan": {
