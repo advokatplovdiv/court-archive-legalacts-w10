@@ -19,7 +19,7 @@
  ],
  "gapq": [],
  "gapv": 1,
- "cycle_reqs": 344,
+ "cycle_reqs": 915,
  "disc": 0,
  "gapstats": {
   "adms_smolyan": {
@@ -309,7 +309,7 @@
     "acts": 12
    },
    "2011": {
-    "probed": 158,
+    "probed": 311,
     "found_cases": 5,
     "acts": 5
    },
@@ -321,5 +321,12 @@
   }
  },
  "pause_until": 0,
- "blocked_runs": 0
+ "blocked_runs": 0,
+ "vlist": [
+  [
+   2011,
+   "01"
+  ]
+ ],
+ "vi": 1
 }
