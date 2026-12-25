@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w10",
- "updated": "2026-12-25 09:31 UTC",
+ "updated": "2026-12-25 09:54 UTC",
  "tasks": [
   {
    "court": "adms_smolyan",
@@ -117,7 +117,7 @@
    "label": "ОС Русе",
    "phase": 2,
    "years": "2014-2010",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 4222,
    "other": 830
@@ -127,10 +127,10 @@
    "label": "ОС Шумен",
    "phase": 2,
    "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
+   "state": "върви",
+   "at": "2014 вид 05 № 210",
+   "decisions": 66,
+   "other": 36
   },
   {
    "court": "adms_silistra",
