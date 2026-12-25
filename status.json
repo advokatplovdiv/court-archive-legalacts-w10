@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w10",
- "updated": "2026-12-25 15:03 UTC",
+ "updated": "2026-12-25 15:45 UTC",
  "tasks": [
   {
    "court": "adms_smolyan",
@@ -130,7 +130,7 @@
    "state": "върви",
    "at": "2013 вид 05 № 1",
    "decisions": 383,
-   "other": 228
+   "other": 229
   },
   {
    "court": "adms_silistra",
