@@ -25,7 +25,7 @@
   ]
  ],
  "gapv": 1,
- "cycle_reqs": 1143,
+ "cycle_reqs": 1400,
  "disc": 0,
  "gapstats": {
   "adms_smolyan": {
@@ -332,13 +332,13 @@
     "acts": 6
    },
    "2013": {
-    "probed": 658,
-    "found_cases": 6,
-    "acts": 6
+    "probed": 742,
+    "found_cases": 7,
+    "acts": 7
    }
   }
  },
- "pause_until": 0,
+ "pause_until": 1798245908.7525384,
  "blocked_runs": 0,
  "gl": [
   [
@@ -3810,5 +3810,5 @@
    743
   ]
  ],
- "gi": 658
+ "gi": 742
 }
