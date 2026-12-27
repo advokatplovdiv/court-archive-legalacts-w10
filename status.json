@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w10",
- "updated": "2026-12-27 11:12 UTC",
+ "updated": "2026-12-27 11:31 UTC",
  "tasks": [
   {
    "court": "adms_smolyan",
@@ -137,7 +137,7 @@
    "label": "АдмС Силистра",
    "phase": 2,
    "years": "2014-2010",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 831,
    "other": 253
@@ -147,10 +147,10 @@
    "label": "АдмС Габрово",
    "phase": 2,
    "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
+   "state": "върви",
+   "at": "2014 вид 07 № 100",
+   "decisions": 45,
+   "other": 38
   },
   {
    "court": "adms_sofia_grad",
