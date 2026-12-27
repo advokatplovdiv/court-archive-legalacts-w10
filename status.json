@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w10",
- "updated": "2026-12-27 15:30 UTC",
+ "updated": "2026-12-27 16:10 UTC",
  "tasks": [
   {
    "court": "adms_smolyan",
@@ -148,9 +148,9 @@
    "phase": 2,
    "years": "2014-2010",
    "state": "върви",
-   "at": "2012 вид 07 № 200",
-   "decisions": 501,
-   "other": 251
+   "at": "2012 вид 06 № 1",
+   "decisions": 536,
+   "other": 277
   },
   {
    "court": "adms_sofia_grad",
