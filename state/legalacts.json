@@ -19,12 +19,7 @@
   "os_ruse",
   "os_shumen"
  ],
- "gapq": [
-  [
-   13,
-   2010
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "cycle_reqs": 1009,
  "disc": 0,
@@ -370,6 +365,11 @@
     "acts": 0
    },
    "2011": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2010": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
