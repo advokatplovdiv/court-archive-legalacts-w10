@@ -2,7 +2,11 @@
  "adms_smolyan": {},
  "adms_blagoevgrad": {},
  "adms_sofia_oblast": {},
- "adms_sofia_grad": {},
+ "adms_sofia_grad": {
+  "Определение": 8,
+  "Протокол": 5,
+  "Разпореждане": 2
+ },
  "os_targovishte": {
   "Решение": 2535,
   "Определение": 1053,
