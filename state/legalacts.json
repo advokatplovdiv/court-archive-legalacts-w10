@@ -20,12 +20,7 @@
   "os_shumen",
   "adms_silistra"
  ],
- "gapq": [
-  [
-   14,
-   2012
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "cycle_reqs": 1030,
  "disc": 0,
@@ -388,6 +383,11 @@
     "acts": 0
    },
    "2013": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2012": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
