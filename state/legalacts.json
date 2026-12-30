@@ -2,7 +2,7 @@
  "task": 15,
  "year_i": 0,
  "kind_i": 0,
- "n": 9333,
+ "n": 9388,
  "misses": 0,
  "done_tasks": [
   "adms_smolyan",
@@ -23,7 +23,7 @@
  ],
  "gapq": [],
  "gapv": 1,
- "cycle_reqs": 458,
+ "cycle_reqs": 1002,
  "disc": 1,
  "gapstats": {
   "adms_smolyan": {
