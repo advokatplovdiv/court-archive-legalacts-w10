@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w10",
- "updated": "2027-01-01 01:32 UTC",
+ "updated": "2027-01-01 02:03 UTC",
  "tasks": [
   {
    "court": "adms_smolyan",
@@ -9,6 +9,7 @@
    "years": "2022-2021",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 0,
    "other": 0
   },
@@ -19,6 +20,7 @@
    "years": "2022-2021",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 0,
    "other": 0
   },
@@ -29,6 +31,7 @@
    "years": "2021-2021",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 0,
    "other": 0
   },
@@ -39,8 +42,9 @@
    "years": "2026-2021",
    "state": "готово",
    "at": "",
-   "decisions": 8540,
-   "other": 14366
+   "from": "",
+   "decisions": 8580,
+   "other": 14426
   },
   {
    "court": "os_targovishte",
@@ -49,6 +53,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 2535,
    "other": 1064
   },
@@ -59,6 +64,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 4717,
    "other": 1863
   },
@@ -69,6 +75,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 2572,
    "other": 1472
   },
@@ -79,6 +86,7 @@
    "years": "2020-2015",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 2764,
    "other": 1157
   },
@@ -89,6 +97,7 @@
    "years": "2014-2010",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 88,
    "other": 80
   },
@@ -99,6 +108,7 @@
    "years": "2014-2010",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 2535,
    "other": 1064
   },
@@ -109,6 +119,7 @@
    "years": "2014-2010",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 1222,
    "other": 665
   },
@@ -119,6 +130,7 @@
    "years": "2014-2010",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 4222,
    "other": 830
   },
@@ -129,6 +141,7 @@
    "years": "2014-2010",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 1992,
    "other": 1225
   },
@@ -139,6 +152,7 @@
    "years": "2014-2010",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 831,
    "other": 253
   },
@@ -149,6 +163,7 @@
    "years": "2014-2010",
    "state": "готово",
    "at": "",
+   "from": "",
    "decisions": 761,
    "other": 346
   },
@@ -158,9 +173,10 @@
    "phase": 2,
    "years": "2014-2010",
    "state": "върви",
-   "at": "2013 вид 07 № 1463",
-   "decisions": 8540,
-   "other": 14366
+   "at": "2013 вид 07 № 1527",
+   "from": "",
+   "decisions": 8580,
+   "other": 14426
   },
   {
    "court": "adms_targovishte",
@@ -169,6 +185,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
+   "from": "",
    "decisions": 0,
    "other": 0
   }
