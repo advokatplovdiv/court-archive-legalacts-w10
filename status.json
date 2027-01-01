@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w10",
- "updated": "2027-01-01 00:46 UTC",
+ "updated": "2027-01-01 01:17 UTC",
  "tasks": [
   {
    "court": "adms_smolyan",
@@ -39,8 +39,8 @@
    "years": "2026-2021",
    "state": "готово",
    "at": "",
-   "decisions": 8448,
-   "other": 14254
+   "decisions": 8508,
+   "other": 14332
   },
   {
    "court": "os_targovishte",
@@ -158,9 +158,9 @@
    "phase": 2,
    "years": "2014-2010",
    "state": "върви",
-   "at": "2013 вид 07 № 1319",
-   "decisions": 8448,
-   "other": 14254
+   "at": "2013 вид 07 № 1413",
+   "decisions": 8508,
+   "other": 14332
   },
   {
    "court": "adms_targovishte",
